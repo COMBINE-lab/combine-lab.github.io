@@ -17,7 +17,7 @@
   doi: https://doi.org/10.64898/2026.11.23.768625
   link: https://doi.org/10.64898/2026.11.23.768625
   is_oa: true
-  oa_url: https://doi.org/10.64898/2026.11.23.768625
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2026/11/24/2026.11.23.768625.full.pdf
 - id: W7225409524
   title: 'spearfish: ultrafast Δ-mapping of long reads to redundant transcriptomes'
   authors:
@@ -36,7 +36,7 @@
   is_oa: true
   oa_url: https://www.biorxiv.org/content/biorxiv/early/2026/11/06/2026.11.05.764698.full.pdf
 - id: W7225417480
-  title: Rapid, accurate, and memory-frugal sub-gene-level quantification of probe-based,
+  title: Rapid, accurate and memory-frugal sub-gene-level quantification of probe-based,
     multiplexed single-cell data
   authors:
   - Dongze He
@@ -124,7 +124,7 @@
   - Joy Goffena
   - Wayne E. Clarke
   - Evan E. Eichler
-  - Theodore  M. Nelson
+  - Theodore M. Nelson
   - Anthony A. Snead
   - Xinxia Peng
   - Marcelo Ayllon
@@ -251,7 +251,7 @@
   title: Highly Constrained Kinetic Models for Single-Cell Gene Expression Analysis
   authors:
   - Hyeon Jin Cho
-  - Christopher H. Bohrer
+  - Christopher Herrick Bohrer
   - Paweł Trzaskoma
   - Jee Min Kim
   - Aleksandra Pękowska
@@ -286,24 +286,6 @@
   link: https://doi.org/10.1093/bioinformatics/btag184
   is_oa: true
   oa_url: https://doi.org/10.1093/bioinformatics/btag184
-- id: doi:10.1101/2025.02.02.636161
-  title: Faster and Scalable Parallel External-Memory Construction of Colored Compacted
-    de Bruijn Graphs with Cuttlefish 3
-  authors:
-  - Jamshed Khan
-  - Laxman Dhulipala
-  - Prashant Pandey
-  - Rob Patro
-  num_authors: 4
-  venue: RECOMB 2026 (Research in Computational Molecular Biology); preprint on bioRxiv
-  year: 2026
-  date: '2026-02-26'
-  type: preprint
-  is_preprint: true
-  doi: https://doi.org/10.1101/2025.02.02.636161
-  link: https://doi.org/10.1101/2025.02.02.636161
-  is_oa: true
-  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11838517/
 - id: W7129495115
   title: 'k ache-hash: A Dynamic, Concurrent, and Cache-Efficient Hash Table for Streaming
     k -mer Operations'
@@ -417,7 +399,7 @@
   title: Contributions of the Petabyte Scale Sequence Search Codeathon toward efforts
     to scale sequence-based searches on SRA
   authors:
-  - Ghosh, Priyanka
+  - Priyanka Ghosh
   - Kjiersten Fagnan
   - Ryan P. Connor
   - Ravinder Pannu
@@ -432,7 +414,7 @@
   - Olaitan Igbagbo Awe
   - Arianna I. Krinos
   - René K. M. Xavier
-  - Polo, Rodrigo Ortega
+  - Rodrigo Ortega Polo
   - Jack W. Roddy
   - Adelaide C. E. Rhodes
   - Alexander P. Sweeten
@@ -441,17 +423,17 @@
   - Harihara Subrahmaniam Muralidharan
   - Amatur Rahman
   - Vinícius Werneck Salazar
-  - Andrew Tritt
+  - Andrew J. Tritt
   - Thomas H. Colligan
   - Katrina Kalantar
-  - Krause, Genevieve R.
+  - Genevieve R. Krause
   - Taylor E. Reiter
   - George T. Lesica
   - Artem Babaian
-  - Lin, Victor
+  - Victor Lin
   - Sergey Madaminov
   - Vadim V. Zalunin
-  - Kristensen, David M.
+  - David M. Kristensen
   - Alexa M. Salsbury
   - Daniel P. Rice
   - James Rodney Brister
@@ -465,6 +447,44 @@
   link: https://doi.org/10.48550/arxiv.2505.06395
   is_oa: true
   oa_url: https://arxiv.org/pdf/2505.06395
+- id: W4407232637
+  title: Faster and Scalable Parallel External-Memory Construction of Colored Compacted
+    de Bruijn Graphs with Cuttlefish 3
+  authors:
+  - Jamshed Khan
+  - Laxman Dhulipala
+  - Prashant Pandey
+  - Rob Patro
+  num_authors: 4
+  venue: bioRxiv (Cold Spring Harbor Laboratory)
+  year: 2025
+  date: '2025-02-06'
+  type: preprint
+  is_preprint: true
+  doi: https://doi.org/10.1101/2025.02.02.636161
+  link: https://doi.org/10.1101/2025.02.02.636161
+  is_oa: true
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11838517/pdf/nihpp-2025.02.02.636161v1.pdf
+- id: W4407806858
+  title: 'U-Index: A Universal Indexing Framework for Matching Long Patterns'
+  authors:
+  - Lorraine A. K. Ayad
+  - Gabriele Fici
+  - Ragnar Groot Koerkamp
+  - Grigorios Loukides
+  - Rob Patro
+  - Giulio Ermanno Pibiri
+  - Solon P. Pissis
+  num_authors: 7
+  venue: Leibniz international proceedings in informatics
+  year: 2025
+  date: '2025-01-01'
+  type: article
+  is_preprint: false
+  doi: https://doi.org/10.4230/lipics.sea.2025.4
+  link: https://doi.org/10.4230/lipics.sea.2025.4
+  is_oa: true
+  oa_url: https://drops.dagstuhl.de/storage/00lipics/lipics-vol338-sea2025/LIPIcs.SEA.2025.4/LIPIcs.SEA.2025.4.pdf
 - id: W4403785152
   title: 'Collapsible tree: interactive web app to present collapsible hierarchies'
   authors:
@@ -498,7 +518,7 @@
   doi: https://doi.org/10.1089/cmb.2024.0714
   link: https://doi.org/10.1089/cmb.2024.0714
   is_oa: true
-  oa_url: https://www.biorxiv.org/content/biorxiv/early/2024/07/13/2024.07.09.602727.full.pdf
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11631793/pdf/cmb.2024.0714.pdf
 - id: W4402776454
   title: A renewed call for open artificial intelligence in biomedicine
   authors:
@@ -679,8 +699,8 @@
     queries'
   authors:
   - Jason Fan
-  - Noor Singh
   - Jamshed Khan
+  - Noor Singh
   - Giulio Ermanno Pibiri
   - Rob Patro
   num_authors: 5
@@ -929,7 +949,7 @@
   doi: https://doi.org/10.1093/bioinformatics/btac142
   link: https://doi.org/10.1093/bioinformatics/btac142
   is_oa: true
-  oa_url: https://www.biorxiv.org/content/biorxiv/early/2021/02/08/2021.02.05.429839.full.pdf
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9191210/
 - id: W4220812447
   title: Alevin-fry unlocks rapid, accurate and memory-frugal quantification of single-cell
     RNA-seq data
@@ -949,7 +969,7 @@
   doi: https://doi.org/10.1038/s41592-022-01408-3
   link: https://doi.org/10.1038/s41592-022-01408-3
   is_oa: true
-  oa_url: https://www.biorxiv.org/content/biorxiv/early/2021/08/26/2021.06.29.450377.full.pdf
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8933848/
 - id: W4210350794
   title: 'AGAMEMNON: an Accurate metaGenomics And MEtatranscriptoMics quaNtificatiON
     analysis suite'
@@ -1207,7 +1227,7 @@
   doi: https://doi.org/10.1089/cmb.2019.0322
   link: https://doi.org/10.1089/cmb.2019.0322
   is_oa: true
-  oa_url: https://www.biorxiv.org/content/biorxiv/early/2018/11/07/464222.1.full.pdf
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7185321/
 - id: W3007273059
   title: 'Tximeta: Reference sequence checksums for provenance identification in RNA-seq'
   authors:
@@ -1422,120 +1442,6 @@
   link: https://doi.org/10.1038/s41398-018-0223-6
   is_oa: true
   oa_url: https://www.nature.com/articles/s41398-018-0223-6.pdf
-- id: W2765745983
-  title: 'Bioconda: sustainable and comprehensive software distribution for the life
-    sciences'
-  authors:
-  - Björn Grüning
-  - Ryan Dale
-  - Andreas Sjödin
-  - Brad Chapman
-  - Jillian Rowe
-  - Christopher H. Tomkins-Tinch
-  - Renan Valieris
-  - Adam Caprez
-  - Bérénice Batut
-  - Mathias Haudgaard
-  - Thomas Cokelaer
-  - Kyle A. Beauchamp
-  - Brent S. Pedersen
-  - Youri Hoogstrate
-  - Anthony Bretaudeau
-  - Devon Ryan
-  - Gildas Le Corguillé
-  - Dilmurat Yusuf
-  - Sebastián Luna-Valero
-  - Rory Kirchner
-  - Karel Brinda
-  - Thomas Wollmann
-  - Martin Raden
-  - Simon van Heeringen
-  - Nicola Soranzo
-  - Lorena Pantano
-  - Zachary Charlop–Powers
-  - Per Unneberg
-  - Matthias De Smet
-  - Marcel Martin
-  - Greg Von Kuster
-  - Tiago Antão
-  - Milad Miladi
-  - Kevin Thornton
-  - Christian Brueffer
-  - Marius van den Beek
-  - Daniel Maticzka
-  - Clemens Blank
-  - Sebastian Will
-  - Kévin Gravouil
-  - Joachim Wolff
-  - Manuel Holtgrewe
-  - Jörg Fallmann
-  - Vitor C. Piro
-  - Ilya A. Shlyakhter
-  - Ayman Yousif
-  - Philip Mabon
-  - Xiao-Ou Zhang
-  - Wei Shen
-  - Jennifer Cabral
-  - Cristel Thomas
-  - Eric Enns
-  - Joseph Brown
-  - Jorrit Boekel
-  - Mattias de Hollander
-  - Jerome Kelleher
-  - Nitesh Turaga
-  - Julian R. de Ruiter
-  - Dave Bouvier
-  - Simon L. Gladman
-  - Saket Choudhary
-  - Nicholas Harding
-  - Florian Eggenhofer
-  - Arne Kratz
-  - Zhuoqing Fang
-  - Robert Kleinkauf
-  - Henning Timm
-  - Peter Cock
-  - Enrico Seiler
-  - Colin Brislawn
-  - Hai Nguyen
-  - Endre Bakken Stovner
-  - Philip Ewels
-  - Matt Chambers
-  - James E. Johnson
-  - Emil Hägglund
-  - Simon H. Ye
-  - Roman Valls Guimerà
-  - Elmar Pruesse
-  - W. Augustine Dunn
-  - Lance R. Parsons
-  - Rob Patro
-  - David Koppstein
-  - Elena Grassi
-  - Inken Wohlers
-  - Alex Reynolds
-  - Macintosh Cornwell
-  - Nicholas Stoler
-  - Daniel J Blankenberg
-  - Guowei He
-  - Marcel Bargull
-  - Alexander Junge
-  - Rick Farouni
-  - Mallory Freeberg
-  - Sourav Singh
-  - Daniel Ross Bogema
-  - Fabio Cumbo
-  - Liang-Bo Wang
-  - David E. Larson
-  - Matthew L. Workentine
-  num_authors: 100
-  venue: Nature Methods
-  year: 2018
-  date: '2018-07-01'
-  type: article
-  is_preprint: false
-  doi: https://doi.org/10.1038/s41592-018-0046-7
-  link: https://doi.org/10.1038/s41592-018-0046-7
-  is_oa: true
-  oa_url: https://www.biorxiv.org/content/biorxiv/early/2017/10/27/207092.full.pdf
 - id: W2811431585
   title: Rich Chromatin Structure Prediction from Hi-C Data
   authors:
@@ -1741,22 +1647,24 @@
   link: https://doi.org/10.1093/bioinformatics/btx428
   is_oa: true
   oa_url: https://www.biorxiv.org/content/biorxiv/early/2016/11/05/085878.full.pdf
-- id: W2950792513
-  title: 'Rainbowfish: A Succinct Colored de Bruijn Graph Representation'
+- id: W2616154919
+  title: 'Towards selective-alignment: Bridging the accuracy gap between alignment-based
+    and alignment-free transcript quantification'
   authors:
-  - Fatemeh Almodaresi
-  - Prashant Pandey
+  - Hirak Sarkar
+  - Mohsen Zakeri
+  - Laraib Malik
   - Rob Patro
-  num_authors: 3
+  num_authors: 4
   venue: bioRxiv (Cold Spring Harbor Laboratory)
   year: 2017
-  date: '2017-05-15'
+  date: '2017-05-17'
   type: preprint
   is_preprint: true
-  doi: https://doi.org/10.1101/138016
-  link: https://doi.org/10.1101/138016
+  doi: https://doi.org/10.1101/138800
+  link: https://doi.org/10.1101/138800
   is_oa: true
-  oa_url: https://www.biorxiv.org/content/biorxiv/early/2017/05/15/138016.full.pdf
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2017/08/24/138800.full.pdf
 - id: W2592811885
   title: Salmon provides fast and bias-aware quantification of transcript expression
   authors:
@@ -1774,7 +1682,7 @@
   doi: https://doi.org/10.1038/nmeth.4197
   link: https://doi.org/10.1038/nmeth.4197
   is_oa: true
-  oa_url: https://www.biorxiv.org/content/biorxiv/early/2016/08/30/021592.full.pdf
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5600148/
 - id: W2558037044
   title: Graph regularized, semi-supervised learning improves annotation of de novo
     transcriptomes
@@ -1852,7 +1760,7 @@
   authors:
   - Nitish Gupta
   - Komal Sanjeev
-  - Wall, Tim
+  - Tim Wall
   - Carl Kingsford
   - Robert Patro
   num_authors: 5

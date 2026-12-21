@@ -139,7 +139,7 @@
   - Joy Goffena
   - Wayne E. Clarke
   - Evan E. Eichler
-  - Theodore M. Nelson
+  - Theodore Maximilian Nelson
   - Anthony A. Snead
   - Xinxia Peng
   - Marcelo Ayllon
@@ -159,7 +159,7 @@
   - André Corvelo
   - Catherine E. Reeves
   - Adrienne Helland
-  - Rajeeva Musunuri
+  - Rajeeva Lochan Musunuri
   - Mahler Revsine
   - Karynne E. Patterson
   - Cate Randall Paschal
@@ -180,7 +180,7 @@
   - Miten Jain
   - Rob Patro
   - Caitlin N. Jacques
-  - Mark Chaisson
+  - Mark J. P. Chaisson
   - Danny E. Miller
   - Elizabeth A. Ostrowski
   - Harriet Dashnow
@@ -216,7 +216,7 @@
   - Brent S. Pedersen
   - Andrew Bai
   - Heng Li
-  - Suyash Shringarpure
+  - Suyash S. Shringarpure
   - Eugene W. Myers
   - Andrew Ho
   num_authors: 22
@@ -361,7 +361,7 @@
 - id: W4413389791
   title: Tree-based differential testing using inferential uncertainty for RNA-seq
   authors:
-  - Noor Singh
+  - Noor Pratap Singh
   - Euphy Y. Wu
   - Jason Fan
   - Michael I. Love
@@ -381,7 +381,7 @@
     read transcriptome quantification'
   authors:
   - Zahra Zare Jousheghani
-  - Noor Singh
+  - Noor Pratap Singh
   - Rob Patro
   num_authors: 3
   venue: Bioinformatics
@@ -397,7 +397,7 @@
   title: Alevin-fry-atac enables rapid and memory frugal mapping of single-cell ATAC-seq
     data using virtual colors for accurate genomic pseudoalignment
   authors:
-  - Noor Singh
+  - Noor Pratap Singh
   - Jamshed Khan
   - Rob Patro
   num_authors: 3
@@ -424,7 +424,7 @@
   - Tessa Pierce Ward
   - Rob Patro
   - Jacquelyn S. Michaelis
-  - Thomas Madden
+  - Thomas L. Madden
   - Camacho Christiam
   - Olaitan Igbagbo Awe
   - Arianna I. Krinos
@@ -440,7 +440,7 @@
   - Vinícius Werneck Salazar
   - Andrew J. Tritt
   - Thomas H. Colligan
-  - Katrina Kalantar
+  - Katrina L. Kalantar
   - Genevieve R. Krause
   - Taylor E. Reiter
   - George T. Lesica
@@ -518,7 +518,7 @@
   oa_url: https://academic.oup.com/bioinformatics/article-pdf/40/11/btae645/60530390/btae645.pdf
 - id: W4403255927
   title: 'Where the Patterns Are: Repetition-Aware Compression for Colored de Bruijn
-    Graphs *'
+    Graphs'
   authors:
   - Alessio Campanelli
   - Giulio Ermanno Pibiri
@@ -566,7 +566,7 @@
     methods
   authors:
   - Zahra Zare Jousheghani
-  - Noor Singh
+  - Noor Pratap Singh
   - Rob Patro
   num_authors: 3
   venue: bioRxiv (Cold Spring Harbor Laboratory)
@@ -715,7 +715,7 @@
   authors:
   - Jason Fan
   - Jamshed Khan
-  - Noor Singh
+  - Noor Pratap Singh
   - Giulio Ermanno Pibiri
   - Rob Patro
   num_authors: 5
@@ -749,7 +749,7 @@
     uncertainty'
   authors:
   - Euphy Y. Wu
-  - Noor Singh
+  - Noor Pratap Singh
   - Kwangbom Choi
   - Mohsen Zakeri
   - Matthew J. Vincent
@@ -770,7 +770,7 @@
 - id: W4378211659
   title: TreeTerminus —creating transcript trees using inferential replicate counts
   authors:
-  - Noor Singh
+  - Noor Pratap Singh
   - Michael I. Love
   - Rob Patro
   num_authors: 3
@@ -786,7 +786,7 @@
 - id: W4362702502
   title: R Packages used in TreeTerminus paper
   authors:
-  - Noor Singh
+  - Noor Pratap Singh
   - Michael I. Love
   - Rob Patro
   num_authors: 3
@@ -964,7 +964,7 @@
   doi: https://doi.org/10.1093/bioinformatics/btac142
   link: https://doi.org/10.1093/bioinformatics/btac142
   is_oa: true
-  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9191210/
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9191210/pdf/btac142.pdf
 - id: W4220812447
   title: Alevin-fry unlocks rapid, accurate and memory-frugal quantification of single-cell
     RNA-seq data
@@ -984,7 +984,7 @@
   doi: https://doi.org/10.1038/s41592-022-01408-3
   link: https://doi.org/10.1038/s41592-022-01408-3
   is_oa: true
-  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8933848/
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8933848/pdf/nihms-1775941.pdf
 - id: W4210350794
   title: 'AGAMEMNON: an Accurate metaGenomics And MEtatranscriptoMics quaNtificatiON
     analysis suite'
@@ -1223,7 +1223,7 @@
   doi: https://doi.org/10.1089/cmb.2019.0322
   link: https://doi.org/10.1089/cmb.2019.0322
   is_oa: true
-  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7185321/
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7185321/pdf/cmb.2019.0322.pdf
 - id: W3007273059
   title: 'Tximeta: Reference sequence checksums for provenance identification in RNA-seq'
   authors:
@@ -1284,7 +1284,7 @@
   title: 'RNA Sequencing Data: Hitchhiker''s Guide to Expression Analysis'
   authors:
   - Koen Van den Berge
-  - Katharina Hembach
+  - Katharina M. Hembach
   - Charlotte Soneson
   - Simone Tiberi
   - Lieven Clement
@@ -1360,7 +1360,7 @@
   title: 'RNA sequencing data: hitchhiker''s guide to expression analysis'
   authors:
   - Koen Van den Berge
-  - Katharina Hembach
+  - Katharina M. Hembach
   - Charlotte Soneson
   - Simone Tiberi
   - Lieven Clement
@@ -1381,7 +1381,7 @@
   title: 'RNA sequencing data: hitchhiker''s guide to expression analysis'
   authors:
   - Koen Van den Berge
-  - Katharina Hembach
+  - Katharina M. Hembach
   - Charlotte Soneson
   - Simone Tiberi
   - Lieven Clement
@@ -1640,7 +1640,7 @@
   doi: https://doi.org/10.1038/nmeth.4197
   link: https://doi.org/10.1038/nmeth.4197
   is_oa: true
-  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5600148/
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5600148/pdf/nihms849351.pdf
 - id: W2558037044
   title: Graph regularized, semi-supervised learning improves annotation of de novo
     transcriptomes
